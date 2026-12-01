@@ -1,0 +1,23 @@
+cell,quantity,expected,got,delta,match
+Form B (LambdaRank) @ fold>=2,MCC vs Table 6,0.294924,0.294924,0.0,PASS
+Form B (LambdaRank) @ fold>=2,AUROC vs Table 5,0.711973,0.711973,0.0,PASS
+Form B (LambdaRank) @ fold>=10,MCC vs Table 6,0.333844,0.333844,0.0,PASS
+Form B (LambdaRank) @ fold>=10,AUROC vs Table 5,0.748544,0.748544,0.0,PASS
+Form C (classifier) @ fold>=2,MCC vs Table 6,0.239176,0.239176,5.551115123125783e-17,PASS
+Form C (classifier) @ fold>=2,AUROC vs Table 5,0.671351,0.671351,0.0,PASS
+Form C (classifier) @ fold>=10,MCC vs Table 6,0.376068,0.376068,0.0,PASS
+Form C (classifier) @ fold>=10,AUROC vs Table 5,0.768111,0.768111,0.0,PASS
+Form A (MLP) @ fold>=2,MCC vs Table 6,0.309913,0.309913,5.551115123125783e-17,PASS
+Form A (MLP) @ fold>=2,AUROC vs Table 5,0.709848,0.709848,0.0,PASS
+Form A (MLP) @ fold>=10,MCC vs Table 6,0.434975,0.434975,0.0,PASS
+Form A (MLP) @ fold>=10,AUROC vs Table 5,0.791288,0.791288,0.0,PASS
+Best ensemble (MLP+cls) [Table 6 zs rule] @ fold>=2,MCC vs Table 6,0.294661,0.294661,5.551115123125783e-17,PASS
+Best ensemble (MLP+cls) [Table 6 zs rule] @ fold>=10,MCC vs Table 6,0.47168,0.47168,5.551115123125783e-17,PASS
+Best ensemble (MLP+cls) [convention L] @ fold>=2,AUROC vs Table 5,0.727303,0.727303,0.0,PASS
+Best ensemble (MLP+cls) [convention L] @ fold>=10,AUROC vs Table 5,0.819823,0.819823,0.0,PASS
+Docking: AD4 @ fold>=2,MCC vs Table 6,0.03078,0.03078,3.122502256758253e-17,PASS
+Docking: AD4 @ fold>=10,MCC vs Table 6,-0.04875,-0.04875,9.71445146547012e-17,PASS
+Docking: Vina @ fold>=2,MCC vs Table 6,0.041675,0.041675,1.3877787807814457e-17,PASS
+Docking: Vina @ fold>=10,MCC vs Table 6,0.070404,0.070404,5.551115123125783e-17,PASS
+Docking: GNINA @ fold>=2,MCC vs Table 6,-0.000414,-0.000414,5.740850503310746e-17,PASS
+Docking: GNINA @ fold>=10,MCC vs Table 6,-0.08009,-0.08009,2.7755575615628914e-17,PASS

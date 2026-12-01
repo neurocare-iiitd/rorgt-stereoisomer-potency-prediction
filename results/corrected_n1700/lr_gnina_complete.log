@@ -1,0 +1,29 @@
+2026-11-21 16:19:45 [INFO] Pairs: 1010  fold>=10: 187  fold>=2: 532  ties: 38
+2026-11-21 16:19:45 [INFO] Saved family folds: 3 seeds x 807 families
+2026-11-21 16:19:45 [INFO] GNINA table: 1719 compounds  (NO IMPUTATION - missing values will raise)
+2026-11-21 16:19:45 [INFO] Compounds with all noF9 features: 1700
+2026-11-21 16:19:45 [INFO] Feature matrix: (1700, 10968) (noF9=10966, GNINA=2)  imputed: 0/1700
+2026-11-21 16:19:45 [INFO] 
+=== LR_GNINA LambdaRank CV (3 seeds x 5 saved folds) ===
+2026-11-21 16:20:19 [INFO]   seed=42  AUROC>=10=0.7127
+2026-11-21 16:20:47 [INFO]   seed=17  AUROC>=10=0.6514
+2026-11-21 16:21:28 [INFO]   seed=91  AUROC>=10=0.7148
+2026-11-21 16:21:28 [INFO] 
+=== SINGLE SIGNALS ===
+2026-11-21 16:21:34 [INFO]   LR_noF9                                        AUROC>=10=0.7485 [0.666,0.822]  AUROC>=2=0.7120 [0.659,0.761]  Dir_all=60.89%  Dir_f10=67.38% 
+2026-11-21 16:21:41 [INFO]   LR_noF9+GNINA (complete)                       AUROC>=10=0.7364 [0.656,0.812]  AUROC>=2=0.6926 [0.640,0.742]  Dir_all=60.00%  Dir_f10=68.98% 
+2026-11-21 16:21:47 [INFO]   MLP_noF9                                       AUROC>=10=0.7913 [0.705,0.870]  AUROC>=2=0.7098 [0.659,0.760]  Dir_all=59.01%  Dir_f10=68.98% 
+2026-11-21 16:21:53 [INFO]   cls_fC3 (Form C XGB)                           AUROC>=10=0.7681 [0.691,0.837]  AUROC>=2=0.6714 [0.619,0.721]  Dir_all=58.85%  Dir_f10=70.59% 
+2026-11-21 16:22:00 [INFO]   AD4 dScore                                     AUROC>=10=0.4741 [0.388,0.559]  AUROC>=2=0.5170 [0.463,0.570]  Dir_all=53.56%  Dir_f10=48.66% 
+2026-11-21 16:22:06 [INFO]   Vina dScore                                    AUROC>=10=0.5422 [0.460,0.628]  AUROC>=2=0.5353 [0.480,0.589]  Dir_all=50.89%  Dir_f10=52.94% 
+2026-11-21 16:22:06 [INFO] 
+=== 5-SIGNAL ENSEMBLES, script-native weights 0.30/0.30/0.30/0.05/0.05 ===
+2026-11-21 16:22:13 [INFO]   GNINA blend  (LR_gnina+MLP+cls+AD4+Vina)       AUROC>=10=0.8266 [0.756,0.887]  AUROC>=2=0.7487 [0.701,0.795]  Dir_all=61.93%  Dir_f10=74.33% <<< MAIN
+2026-11-21 16:22:19 [INFO]   CONTROL no-GNINA (LR+MLP+cls+AD4+Vina)         AUROC>=10=0.8279 [0.759,0.887]  AUROC>=2=0.7538 [0.706,0.800]  Dir_all=62.86%  Dir_f10=76.47% <<< CONTROL
+2026-11-21 16:22:19 [INFO] 
+=== 5-SIGNAL ENSEMBLES, brief's weights 0.20 each ===
+2026-11-21 16:22:25 [INFO]   GNINA blend  0.20 each                         AUROC>=10=0.7939 [0.720,0.861]  AUROC>=2=0.7306 [0.680,0.778]  Dir_all=60.80%  Dir_f10=74.33% 
+2026-11-21 16:22:32 [INFO]   CONTROL no-GNINA 0.20 each                     AUROC>=10=0.7980 [0.726,0.864]  AUROC>=2=0.7344 [0.685,0.782]  Dir_all=61.21%  Dir_f10=75.40% 
+2026-11-21 16:22:32 [INFO] 
+Brier / RMSE_prob: NO CODE EXISTS in this pipeline -- not computed.
+2026-11-21 16:22:32 [INFO] Saved -> results/final_complete/final_leaderboard_lr_gnina_complete.csv

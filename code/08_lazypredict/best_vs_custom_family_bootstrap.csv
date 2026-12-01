@@ -1,0 +1,2 @@
+variant,model,RMSE_delta,conditional_CI_low,conditional_CI_high,families,bootstrap_replicates,note
+ML_F1,LGBMRegressor,7.842833161875173e-05,-0.00392627373769819,0.0041248306738905765,807,3000,Conditional on the selected model; does not correct model-selection optimism.

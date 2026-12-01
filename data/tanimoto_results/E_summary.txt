@@ -1,0 +1,185 @@
+step_E_tanimoto_all_pairs started: 2026-10-08 18:50
+
+═══ Loading 1029 pairs ═══
+  Pairs: 1029  |  Columns: ['rank', 'family_id', 'target_chembl_id', 'id1', 'smi1', 'id2', 'smi2', 'n_stereocenters', 'id1_has_mol2', 'id2_has_mol2', 'both_mol2', 'smiles_ok', 'fold_difference', 'classification', 'activity_type', 'activity_units', 'target_name', 'organism', 'min_variant', 'max_variant', 'min_value', 'max_value', 'TSI', 'TSI_class', 'activity1', 'activity2']
+
+
+═══ E1: Descriptor similarity for all 1029 pairs ═══
+  Loading RDKit_2D ...
+    RDKit_2D: done  (1029 pairs × 217 features)
+  Loading RDKit_3D_Shape ...
+    RDKit_3D_Shape: done  (1029 pairs × 11 features)
+  Loading RDKit_3D_AC3D ...
+    RDKit_3D_AC3D: done  (1029 pairs × 80 features)
+  Loading RDKit_3D_RDF ...
+    RDKit_3D_RDF: done  (1029 pairs × 210 features)
+  Loading RDKit_3D_WHIM ...
+    RDKit_3D_WHIM: done  (1029 pairs × 114 features)
+  Loading RDKit_3D_GETAWAY ...
+    RDKit_3D_GETAWAY: done  (1029 pairs × 273 features)
+  Loading RDKit_3D_MORSE ...
+    RDKit_3D_MORSE: done  (1029 pairs × 224 features)
+  Loading Mordred_all ...
+    Mordred_all: done  (1029 pairs × 1491 features)
+  Loading PaDEL_TDB ...
+    PaDEL_TDB: done  (1029 pairs × 16523 features)
+
+  ✅ E1 saved: E1_descriptor_similarity_1029.csv  [(9261, 18)]
+
+
+═══ E2: Fingerprint similarity for all 1029 pairs ═══
+  Loading FP01_TopTorsion ...
+    FP01_TopTorsion: done  (2048 bits, binary=True)
+  Loading FP02_ECFP6chiral ...
+    FP02_ECFP6chiral: done  (2048 bits, binary=True)
+  Loading FP03_ECFP4chiral ...
+    FP03_ECFP4chiral: done  (2048 bits, binary=True)
+  Loading FP04_ECFP4nochiral ...
+    FP04_ECFP4nochiral: done  (2048 bits, binary=True)
+  Loading FP05_ECFP6nochiral ...
+    FP05_ECFP6nochiral: done  (2048 bits, binary=True)
+  Loading FP06_MACCS ...
+    FP06_MACCS: done  (167 bits, binary=True)
+  Loading FP07_AtomPair ...
+    FP07_AtomPair: done  (2048 bits, binary=True)
+  Loading FP08_Topological ...
+    FP08_Topological: done  (2048 bits, binary=True)
+  Loading FP09_Pattern ...
+    FP09_Pattern: done  (2048 bits, binary=True)
+  Loading FP10_FCFP4chiral ...
+    FP10_FCFP4chiral: done  (2048 bits, binary=True)
+  Loading FP11_FCFP6chiral ...
+    FP11_FCFP6chiral: done  (2048 bits, binary=True)
+  Loading FP12_Avalon ...
+    FP12_Avalon: done  (1024 bits, binary=True)
+  Loading FP13_Layered ...
+    FP13_Layered: done  (2048 bits, binary=True)
+  Loading FP14_USRCAT ...
+    FP14_USRCAT: done  (60 bits, binary=False)
+  Loading P01_SubstructureFP ...
+    P01_SubstructureFP: done  (307 bits, binary=True)
+  Loading P02_SubstructureCount ...
+    P02_SubstructureCount: done  (307 bits, binary=False)
+  Loading P03_PubChem ...
+    P03_PubChem: done  (881 bits, binary=True)
+  Loading P04_KlekotaRoth ...
+    P04_KlekotaRoth: done  (4860 bits, binary=True)
+  Loading P05_KlekotaRothCount ...
+    P05_KlekotaRothCount: done  (4860 bits, binary=False)
+  Loading P06_MACCS ...
+    P06_MACCS: done  (166 bits, binary=True)
+  Loading P07_CDK ...
+    P07_CDK: done  (1024 bits, binary=True)
+  Loading P08_CDKExtended ...
+    P08_CDKExtended: done  (1024 bits, binary=True)
+  Loading P09_CDKGraphOnly ...
+    P09_CDKGraphOnly: done  (1024 bits, binary=True)
+  Loading P10_AtomPairs2D ...
+    P10_AtomPairs2D: done  (780 bits, binary=True)
+  Loading P11_AtomPairs2DCount ...
+    P11_AtomPairs2DCount: done  (780 bits, binary=False)
+  Loading P12_EState ...
+    P12_EState: done  (79 bits, binary=True)
+
+  ✅ E2 saved: E2_fingerprint_similarity_1029.csv  [(26754, 16)]
+
+
+═══ E3: Stereo-sensitive descriptor analysis ═══
+  RDKit_2D: 1 / 217 features stereo-sensitive
+  RDKit_3D_Shape: 11 / 11 features stereo-sensitive
+  RDKit_3D_AC3D: 71 / 80 features stereo-sensitive
+  RDKit_3D_RDF: 210 / 210 features stereo-sensitive
+  RDKit_3D_WHIM: 114 / 114 features stereo-sensitive
+  RDKit_3D_GETAWAY: 271 / 273 features stereo-sensitive
+  RDKit_3D_MORSE: 217 / 224 features stereo-sensitive
+  Mordred_all: 51 / 1491 features stereo-sensitive
+  PaDEL_TDB: 399 / 16523 features stereo-sensitive
+
+  ✅ E3 saved: E3_stereo_sensitive_descriptors.csv  [(19143, 9)]
+
+
+═══ E4: Stereo-sensitive fingerprint analysis ═══
+  ✅ E4 saved: E4_stereo_sensitive_fingerprints.csv  [(26, 13)]
+
+
+═══ E5: Descriptor overlap across tools ═══
+  RDKit descriptors       : 1129
+  Mordred descriptors     : 1491
+  PaDEL descriptors       : 16523
+  RDKit ∩ Mordred         : 57
+  RDKit ∩ PaDEL           : 1
+  Mordred ∩ PaDEL         : 9
+  RDKit ∩ Mordred ∩ PaDEL : 1
+  ✅ E5 saved: E5_descriptor_overlap.csv  [(19077, 5)]
+
+
+═══ E6: Fingerprint overlap across engines ═══
+  ✅ E6 saved: E6_fingerprint_overlap.csv  [(18, 6)]
+  FP concepts in BOTH RDKit & PaDEL: 1
+    → ['MACCS']
+
+
+═══ SUMMARY ═══
+
+── Descriptor sets (E1): stereo-sensitivity ──
+                  mean_cosine  mean_pct_sensitive  n_pairs
+descriptor_set                                            
+Mordred_all            0.9997              2.6406     1029
+PaDEL_TDB              0.9953              1.5347     1029
+RDKit_2D               1.0000              0.0711     1029
+RDKit_3D_AC3D          0.9997             37.2072     1029
+RDKit_3D_GETAWAY       0.9992             82.7208     1029
+RDKit_3D_MORSE         1.0000             93.8232     1029
+RDKit_3D_RDF           0.9653             87.2581     1029
+RDKit_3D_Shape         0.9962             89.5848     1029
+RDKit_3D_WHIM          0.9983             75.2083     1029
+
+── Fingerprints (E4): stereo-distinguishing power ──
+                fp_id fp_engine  is_stereo_aware  pct_distinguishes  mean_tanimoto  pct_blind
+          FP14_USRCAT     RDKit             True             100.00       0.952852       0.49
+     FP02_ECFP6chiral     RDKit             True              92.23       0.841552       7.77
+     FP11_FCFP6chiral     RDKit             True              89.50       0.910009      10.50
+     FP03_ECFP4chiral     RDKit             True              88.24       0.902876      11.76
+     FP10_FCFP4chiral     RDKit             True              69.68       0.962171      30.32
+      FP01_TopTorsion     RDKit            False               0.00       1.000000     100.00
+   FP04_ECFP4nochiral     RDKit            False               0.00       1.000000     100.00
+   FP05_ECFP6nochiral     RDKit            False               0.00       1.000000     100.00
+           FP06_MACCS     RDKit            False               0.00       1.000000     100.00
+        FP07_AtomPair     RDKit            False               0.00       1.000000     100.00
+     FP08_Topological     RDKit            False               0.00       1.000000     100.00
+         FP09_Pattern     RDKit            False               0.00       1.000000     100.00
+          FP12_Avalon     RDKit            False               0.00       1.000000     100.00
+         FP13_Layered     RDKit            False               0.00       1.000000     100.00
+   P01_SubstructureFP     PaDEL            False               0.00       1.000000     100.00
+P02_SubstructureCount     PaDEL            False               0.00       1.000000     100.00
+          P03_PubChem     PaDEL            False               0.00       1.000000     100.00
+      P04_KlekotaRoth     PaDEL            False               0.00       1.000000     100.00
+ P05_KlekotaRothCount     PaDEL            False               0.00       1.000000     100.00
+            P06_MACCS     PaDEL            False               0.00       1.000000     100.00
+              P07_CDK     PaDEL            False               0.00       1.000000     100.00
+      P08_CDKExtended     PaDEL            False               0.00       1.000000     100.00
+     P09_CDKGraphOnly     PaDEL            False               0.00       1.000000     100.00
+      P10_AtomPairs2D     PaDEL            False               0.00       1.000000     100.00
+ P11_AtomPairs2DCount     PaDEL            False               0.00       1.000000     100.00
+           P12_EState     PaDEL            False               0.00       1.000000     100.00
+
+── Top 15 stereo-sensitive descriptors (E3) ──
+descriptor descriptor_set  pct_pairs_sensitive  mean_norm_delta
+ MORSE_023 RDKit_3D_MORSE                99.51         0.745003
+ MORSE_117 RDKit_3D_MORSE                99.42         0.634787
+ MORSE_215 RDKit_3D_MORSE                99.32         0.756926
+ MORSE_202 RDKit_3D_MORSE                99.32         0.664161
+ MORSE_181 RDKit_3D_MORSE                99.32         0.660712
+ MORSE_059 RDKit_3D_MORSE                99.22         0.767095
+ MORSE_183 RDKit_3D_MORSE                99.22         0.748501
+ MORSE_169 RDKit_3D_MORSE                99.22         0.681815
+ MORSE_143 RDKit_3D_MORSE                99.22         0.676598
+ MORSE_079 RDKit_3D_MORSE                99.22         0.663255
+ MORSE_009 RDKit_3D_MORSE                99.22         0.656969
+ MORSE_205 RDKit_3D_MORSE                99.22         0.637731
+ MORSE_119 RDKit_3D_MORSE                99.13         0.730999
+ MORSE_103 RDKit_3D_MORSE                99.13         0.653326
+ MORSE_106 RDKit_3D_MORSE                99.13         0.622573
+
+── Descriptor overlap (E5) ──
+  Exact name matches: RDKit∩Mordred=57, RDKit∩PaDEL=1, Mordred∩PaDEL=9, All three=1

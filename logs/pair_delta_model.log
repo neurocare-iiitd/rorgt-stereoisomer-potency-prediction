@@ -1,0 +1,15 @@
+2026-11-30 01:50:46,907 [INFO] StereoAtlas RORγ — Pair-Difference Model
+2026-11-30 01:50:46,907 [INFO] Mode: all | augment: True | n_jobs: 36
+2026-11-30 01:50:46,907 [INFO] Loading feature matrices …
+2026-11-30 01:50:49,695 [INFO] Building pair-difference dataset …
+2026-11-30 01:50:49,734 [INFO]   pairs_used: (1010, 38)
+2026-11-30 01:50:51,125 [INFO]   Built 1010 pairs (0 skipped — missing features)
+2026-11-30 01:50:51,351 [INFO]   ΔF9 shape: (1010, 46528)
+2026-11-30 01:50:51,352 [INFO]   ΔF1 shape: (1010, 8192)
+2026-11-30 01:50:51,352 [INFO]   Non-tied pairs: 972
+2026-11-30 01:50:51,355 [INFO]   Total pairs: 1010 | Non-tied: 972
+2026-11-30 01:50:51,411 [INFO]   ΔF9 — non-zero features: 11977 / 46528
+2026-11-30 01:50:51,411 [INFO] 
+============================================================
+2026-11-30 01:50:51,411 [INFO] MODE δ1 — ΔF9 PyDescC (46k→auto) → LightGBM → Δpact
+2026-11-30 01:50:51,411 [INFO] ============================================================

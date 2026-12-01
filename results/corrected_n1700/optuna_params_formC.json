@@ -1,0 +1,28 @@
+{
+  "fC3_DF9_DF1_DF11": {
+    "n_estimators": 937,
+    "num_leaves": 41,
+    "min_child_samples": 7,
+    "learning_rate": 0.08870056397507974,
+    "colsample_bytree": 0.47974489178328084,
+    "subsample": 0.8806397167776906,
+    "reg_alpha": 0.0002122515548758004,
+    "reg_lambda": 0.00039918185989878843,
+    "objective": "binary",
+    "metric": "auc",
+    "verbose": -1
+  },
+  "fC4_DF9_DMAP4C_DF1_DF11": {
+    "n_estimators": 982,
+    "num_leaves": 112,
+    "min_child_samples": 5,
+    "learning_rate": 0.13826189316223852,
+    "colsample_bytree": 0.7910877165202741,
+    "subsample": 0.6061695553391381,
+    "reg_alpha": 0.0006053891567028107,
+    "reg_lambda": 0.000614933705708711,
+    "objective": "binary",
+    "metric": "auc",
+    "verbose": -1
+  }
+}

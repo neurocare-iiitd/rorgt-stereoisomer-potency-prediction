@@ -1,0 +1,55 @@
+state,model,variant,folds_completed,seconds,error,traceback
+complete,AdaBoostRegressor,ML_F1,15,124.00362933299948,,
+complete,BaggingRegressor,ML_F1,15,83.44267695804592,,
+complete,BayesianRidge,ML_F1,15,167.0581952500006,,
+complete,DecisionTreeRegressor,ML_F1,15,32.90284741600044,,
+complete,DummyRegressor,ML_F1,15,9.635973750031553,,
+complete,ElasticNet,ML_F1,15,20.334854999906383,,
+timeout,ElasticNetCV,ML_F1,3,240.17237795799974,Hard process budget of 240s reached; partial runs excluded from leaderboard.,
+complete,ExtraTreeRegressor,ML_F1,15,50.672117374953814,,
+timeout,ExtraTreesRegressor,ML_F1,10,240.1617610839994,Hard process budget of 240s reached; partial runs excluded from leaderboard.,
+complete,GammaRegressor,ML_F1,15,23.952549209003337,,
+timeout,GaussianProcessRegressor,ML_F1,2,240.26974187499945,Hard process budget of 240s reached; partial runs excluded from leaderboard.,
+complete,GradientBoostingRegressor,ML_F1,15,194.53640570899006,,
+timeout,HistGradientBoostingRegressor,ML_F1,11,240.05108279100023,Hard process budget of 240s reached; partial runs excluded from leaderboard.,
+complete,HuberRegressor,ML_F1,15,220.451164792059,,
+complete,KNeighborsRegressor,ML_F1,15,18.647847416927107,,
+complete,KernelRidge,ML_F1,15,17.77468333300203,,
+complete,LGBMRegressor,ML_F1,15,75.46723245806061,,
+failed,Lars,ML_F1,0,1.6873809579992667,"RuntimeError(""{'Lars': OverflowError('int too large to convert to float')}"")","Traceback (most recent call last):
+  File ""/Users/saisaran/Desktop/M.tech_desc_fp/ML_model/Lazy_predict/run_lazypredict.py"", line 86, in worker
+    raise RuntimeError(str(reg.errors) or 'LazyPredict returned no predictions')
+RuntimeError: {'Lars': OverflowError('int too large to convert to float')}
+"
+timeout,LarsCV,ML_F1,0,240.3106887920003,Hard process budget of 240s reached; partial runs excluded from leaderboard.,
+complete,Lasso,ML_F1,15,14.404153374955058,,
+timeout,LassoCV,ML_F1,3,240.1509213749996,Hard process budget of 240s reached; partial runs excluded from leaderboard.,
+complete,LassoLars,ML_F1,15,14.91823679197114,,
+timeout,LassoLarsCV,ML_F1,9,240.22917308399974,Hard process budget of 240s reached; partial runs excluded from leaderboard.,
+failed,LassoLarsIC,ML_F1,0,2.6965251660440117,"RuntimeError(""{'LassoLarsIC': ValueError('You are using LassoLarsIC in the case where the number of samples is smaller than the number of features. In this setting, getting a good estimate for the variance of the noise is not possible. Provide an estimate of the noise variance in the constructor.')}"")","Traceback (most recent call last):
+  File ""/Users/saisaran/Desktop/M.tech_desc_fp/ML_model/Lazy_predict/run_lazypredict.py"", line 86, in worker
+    raise RuntimeError(str(reg.errors) or 'LazyPredict returned no predictions')
+RuntimeError: {'LassoLarsIC': ValueError('You are using LassoLarsIC in the case where the number of samples is smaller than the number of features. In this setting, getting a good estimate for the variance of the noise is not possible. Provide an estimate of the noise variance in the constructor.')}
+"
+complete,LinearRegression,ML_F1,15,57.56103333400097,,
+complete,LinearSVR,ML_F1,15,34.51093770800071,,
+complete,MLPRegressor,ML_F1,15,210.7027602500748,,
+complete,NuSVR,ML_F1,15,90.10760333400685,,
+complete,OrthogonalMatchingPursuit,ML_F1,15,69.1358144589467,,
+complete,OrthogonalMatchingPursuitCV,ML_F1,15,30.72508129200014,,
+complete,PassiveAggressiveRegressor,ML_F1,15,46.23911575006787,,
+complete,PoissonRegressor,ML_F1,15,19.374025541939773,,
+complete,QuantileRegressor,ML_F1,15,114.7108992500007,,
+failed,RANSACRegressor,ML_F1,0,0.9544322089059278,"RuntimeError(""{'RANSACRegressor': ValueError('`min_samples` may not be larger than number of samples: n_samples = 1364.')}"")","Traceback (most recent call last):
+  File ""/Users/saisaran/Desktop/M.tech_desc_fp/ML_model/Lazy_predict/run_lazypredict.py"", line 86, in worker
+    raise RuntimeError(str(reg.errors) or 'LazyPredict returned no predictions')
+RuntimeError: {'RANSACRegressor': ValueError('`min_samples` may not be larger than number of samples: n_samples = 1364.')}
+"
+complete,RandomForestRegressor,ML_F1,15,107.11894412500078,,
+complete,Ridge,ML_F1,15,24.12252350000199,,
+complete,RidgeCV,ML_F1,15,17.383461249999527,,
+complete,SGDRegressor,ML_F1,15,25.007435124999574,,
+complete,SVR,ML_F1,15,90.94113487494178,,
+complete,TransformedTargetRegressor,ML_F1,15,39.35877983307,,
+complete,TweedieRegressor,ML_F1,15,22.098829083959572,,
+complete,XGBRegressor,ML_F1,15,70.66510325006675,,

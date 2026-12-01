@@ -1,0 +1,16 @@
+row_0,"Equivalent
+(<2x)","Mild
+(2-5x)","Moderate
+(5-10x)","Strong
+(10-50x)","Extreme
+(>=50x)"
+"Equivalent
+(<2x)",394,78,3,3,0
+"Mild
+(2-5x)",172,70,12,4,1
+"Moderate
+(5-10x)",55,20,4,5,2
+"Strong
+(10-50x)",49,31,8,13,1
+"Extreme
+(>=50x)",23,24,18,18,2

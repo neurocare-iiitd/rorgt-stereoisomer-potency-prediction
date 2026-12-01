@@ -1,0 +1,11 @@
+descriptor_set,tool,metric,n_valid,pct_blind,mean_sim,mean_pct_sensitive,spearman_r_vs_fold,step2_label
+PyDescC*,PyDescC*,MinMax_Tanimoto,1029,0.0,0.9817,3.3,-0.0457,CHIRAL-SENSITIVE
+RDKit_3D_GETAWAY,RDKit,tanimoto_cont,1029,0.2,0.9971,82.72,-0.0571,NOT_TESTED
+RDKit_3D_RDF,RDKit,tanimoto_cont,1029,0.2,0.9306,87.26,0.0224,NOT_TESTED
+RDKit_3D_WHIM,RDKit,tanimoto_cont,1029,0.2,0.9656,75.21,-0.0157,NOT_TESTED
+RDKit_3D_Shape,RDKit,tanimoto_cont,1029,0.3,0.9709,89.58,-0.0188,NOT_TESTED
+RDKit_3D_AC3D,RDKit,tanimoto_cont,1029,2.4,0.9986,37.21,-0.0285,NOT_TESTED
+Mordred_all,Mordred,tanimoto_cont,1029,9.9,0.9994,2.64,-0.0826,NOT_TESTED
+PaDEL_TDB,PaDEL,tanimoto_cont,1029,23.9,0.9825,1.53,-0.1587,NOT_TESTED
+RDKit_3D_MORSE,RDKit,tanimoto_cont,1029,40.8,1.0,93.82,-0.0291,NOT_TESTED
+RDKit_2D,RDKit,tanimoto_cont,1029,100.0,1.0,0.07,,NOT_TESTED

@@ -1,0 +1,105 @@
+{
+  "created_utc": "2026-10-13T19:56:14.063409+00:00",
+  "inputs": {
+    "ad4": {
+      "path": "/Users/saisaran/Desktop/M.tech_desc_fp/ML_model/JSS_documentation/exp_vs_pred_ad4_full_merged.csv",
+      "sha256": "9485b18069f3684769a47c3be1331ac7ecae7d97e5d145f36b956514608d022b"
+    },
+    "vina": {
+      "path": "/Users/saisaran/Desktop/M.tech_desc_fp/ML_model/JSS_documentation/exp_vs_pred_vina_full_merged.csv",
+      "sha256": "e970167ebd48f1212a3c2fb3dd7ee447e49d35c6e92995d135de78ef0cada5c4"
+    },
+    "pairs": {
+      "path": "/Users/saisaran/Desktop/M.tech_desc_fp/ML_model/04_features/pairs_ml.csv",
+      "sha256": "3979f421fb0856c32e288ab9306aa0f9d4101010955c54dc3a0d0fdc6d438858"
+    },
+    "f1": {
+      "path": "/Users/saisaran/Desktop/M.tech_desc_fp/ML_model/04_features/F1_rdkit_chiral_fps.npz",
+      "sha256": "69885042e758fad754ece145772174d0fc01cc3f7a44ea1fb7675afbe118e97a"
+    },
+    "metadata": {
+      "path": "/Users/saisaran/Desktop/M.Tech_IP/ChemBL_SQL/All_species_v3/outputs/descriptor_benchmark/Nuclear_receptor_ROR-gamma_CHEMBL1741186/DESCRIPTOR_INPUT.csv",
+      "sha256": "9425790dcc350d27c69243e711b016e49243260a79ce692a2bc4e25dca6b8016"
+    },
+    "structures": {
+      "path": "/Users/saisaran/Desktop/M.Tech_IP/ChemBL_SQL/All_species_v3/outputs/all_pairs_analysis_full/verified_pairs_1029.csv",
+      "sha256": "3765ebe2bf943bf3ae8f9427f702d602b022f4f5f28592150696de4319670bfa"
+    }
+  },
+  "script_sha256": "c258cca715fcdabc3702b8d6c3a32f7eec4035497e8cb83ba851305598b149b9",
+  "versions": {
+    "numpy": "1.26.4",
+    "pandas": "3.0.3",
+    "scipy": "1.17.1",
+    "sklearn": "1.9.0",
+    "lightgbm": "4.7.0",
+    "xgboost": "3.2.0"
+  },
+  "counts": {
+    "original_compounds": 1735,
+    "ad4": 1723,
+    "vina": 1733,
+    "both_docking": 1723,
+    "compounds_used": 1707,
+    "families_A": 807,
+    "pairs_used": 1010,
+    "families_pairs": 804,
+    "pairs_original": 1029,
+    "experimental_ties": 38,
+    "positive_delta": 519,
+    "negative_delta": 453,
+    "strict_metadata_pairs": 880,
+    "compound_label_disagreements": 231,
+    "pair_endpoint_metadata_disagreements": 79
+  },
+  "group_correction": {
+    "achiral_graph_collisions": 4,
+    "original_families": 825,
+    "corrected_families_all": 821
+  },
+  "seeds": [
+    42,
+    17,
+    91
+  ],
+  "n_splits": 5,
+  "variants": [
+    "Dock_AD4",
+    "Dock_Vina",
+    "Dock_Consensus",
+    "ML_F1",
+    "Hybrid_AD4",
+    "Hybrid_Vina",
+    "Hybrid_Both"
+  ],
+  "label_source": "pact supplied in agreeing AD4/Vina CSVs",
+  "label_status": "Provisional compound-level activity; assay-level aggregation provenance unresolved.",
+  "hyperparameters": {
+    "A_B": {
+      "class": "LGBMRegressor",
+      "n_estimators": 300,
+      "learning_rate": 0.05,
+      "num_leaves": 31,
+      "min_child_samples": 20,
+      "reg_alpha": 0,
+      "reg_lambda": 0,
+      "n_jobs": 2,
+      "deterministic": true,
+      "force_col_wise": true
+    },
+    "C": {
+      "class": "XGBClassifier",
+      "n_estimators": 200,
+      "learning_rate": 0.05,
+      "max_depth": 5,
+      "tree_method": "hist",
+      "n_jobs": 2,
+      "scale_pos_weight": "n_negative / n_positive in training fold"
+    }
+  },
+  "B_protocol": "Signed F1_A-F1_B; docking E_B-E_A. Train augment (x,y),(-x,-y); predict (f(x)-f(-x))/2.",
+  "C_protocol": "Absolute pair differences; two labels abs(delta)>=log10(2) and >=1; classification threshold0.5.",
+  "consensus": "Average of -energy z scores; mean and population SD fitted on training compounds only.",
+  "excluded": "Absent/invalid docking or activity; unsupported endpoint; pairs with mixed endpoints or unsupported pair units.",
+  "test_selection": "No tuning or model selection using held-out folds. Descriptive best observed is not independent validation."
+}

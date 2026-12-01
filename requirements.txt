@@ -1,0 +1,15 @@
+# Pinned from the environment these results were produced in (python 3.10.22).
+# rdkit is pip-installable as rdkit; via conda use conda-forge::rdkit.
+lightgbm==4.7.0
+mapchiral==0.0.7
+matplotlib==3.10.9
+mhfp==1.9.6
+numpy==1.26.4
+optuna==5.0.0
+pandas==2.3.3
+rdkit==2026.03.5
+scikit-learn==1.7.2
+scipy==1.15.3
+seaborn==0.13.2
+tmap-viz==1.0.16
+xgboost==3.2.0

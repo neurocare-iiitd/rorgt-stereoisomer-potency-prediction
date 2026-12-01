@@ -1,0 +1,8 @@
+{
+  "source": "User clarification during this benchmark, 2026-10-14 Asia/Kolkata",
+  "confirmed": true,
+  "description": "Supplied compound-level pact values are from ChEMBL IC50, Kd, EC50 or Ki, converted to molar concentration as pActivity = -log10(M) = 9 - log10(nM). For multiple measurements within a compound/family, the median across replicates of its dominant assay type was used.",
+  "authorization": "User explicitly confirmed using these supplied compound-level labels for the corrected benchmark.",
+  "implication": "Disagreement with older descriptor mean activities can reflect median versus mean aggregation or endpoint selection; it is not automatically a label error.",
+  "verification_limit": "Assay-level source records and aggregation code were not supplied with the two merged docking tables. This run verifies matching compound IDs and identical labels between engines, but does not independently reproduce the aggregation."
+}

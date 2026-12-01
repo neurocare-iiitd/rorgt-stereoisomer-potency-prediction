@@ -1,0 +1,19 @@
+fp_concept,in_RDKit,RDKit_id,in_PaDEL,PaDEL_id,in_both
+MACCS,True,FP06_MACCS,True,P06_MACCS,True
+AtomPairs2D,False,,True,P10_AtomPairs2D,False
+AtomPairs (RDKit),True,FP07_AtomPair,False,,False
+EState,False,,True,P12_EState,False
+TopologicalTorsion,True,FP01_TopTorsion,False,,False
+ECFP4,True,FP03_ECFP4chiral + FP04_ECFP4nochiral,False,,False
+ECFP6,True,FP02_ECFP6chiral + FP05_ECFP6nochiral,False,,False
+FCFP4,True,FP10_FCFP4chiral,False,,False
+FCFP6,True,FP11_FCFP6chiral,False,,False
+SubstructureFP,False,,True,P01_SubstructureFP,False
+KlekotaRoth,False,,True,P04_KlekotaRoth,False
+PubChem,False,,True,P03_PubChem,False
+CDK,False,,True,P07_CDK,False
+CDKExtended,False,,True,P08_CDKExtended,False
+CDKGraphOnly,False,,True,P09_CDKGraphOnly,False
+USRCAT (3D),True,FP14_USRCAT,False,,False
+Layered,True,FP13_Layered,False,,False
+Avalon,True,FP12_Avalon,False,,False
