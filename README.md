@@ -80,6 +80,6 @@ results/
 
 ## Citation
 
-> Zenodo DOI to be added upon release.
+https://doi.org/10.5281/zenodo.24720857
 
-Saisaran Thangaraj, N. Arul Murugan. *Stereo-aware machine learning for RORγt inverse agonists.* IIIT-Delhi, 2026. Zenodo.
+Saisaran Thangaraj, N. Arul Murugan. *Stereo-Aware Machine Learning for RORγ Stereoisomer Potency Prediction* IIIT-Delhi, 2026. Zenodo.
